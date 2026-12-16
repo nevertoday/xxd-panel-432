@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 432｜Clay Boot Screen: keeps the photograph above and turns the lower half into a Y2K pop poster on a cool white gradient. The subject becomes a glossy clay symbol; objects become pixel voxel icons. Bitmap letters sit largest on top, in stepped isometric extrusion of the most saturated colour, black secondary and a warm accent, high-key and high-chroma. Diagonal bands cross in front of and behind the symbol. Centred, the symbol sits low, icons bleed lower left and upper right, bands bleed at the sides. The title names an object, action or place, like boot-screen lettering, with a museum label below; any language, simplified Chinese when used, English only beside it, no reflective musings. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-432 or asks for a clay boot screen or extruded bitmap type from a photo.",
+  "short_description": "黏土开机：把照片主体收成光泽黏土符号，用点阵挤出大字和斜向字带围住",
+  "zh-CN": {
+    "name": "黏土开机",
+    "tagline": "把照片主体收成光泽黏土符号，用点阵挤出大字和斜向字带围住。",
+    "look": "上半留着原照片的真实摄影风貌，主体、物件和现场的光都在，不往这里加字。下半换成冷白渐变的底，主体收成居中的光泽黏土符号，物件收成像素体素图标；点阵大字在最上、最大，用主色做成阶梯状的等轴挤出，带着柔光，循环字带斜着交叉，从符号前面和后面穿过去。颜色跟着照片走，最饱和的颜色做主色，黑做辅色，暖色点缀，高调高纯，冷暖对得很开，明朗、雀跃、有冲劲。画面沿中轴对称，符号压在标题下方，图标从左下和右上出血配重，字带从左右边出血，上下留页边，标题和符号不碰画边，下半里图文和留白大致相当；标题取照片里的具体物件、动作或地点，像老电脑开机屏上的字，底下配展签注释，文字不限语种，用到中文时用简体，英文只作陪衬，不写感悟。",
+    "traits": [
+      "光泽黏土中心符号",
+      "像素体素图标",
+      "主色阶梯等轴点阵字",
+      "斜向交叉的循环字带",
+      "冷白渐变与开机屏标题"
+    ],
+    "good": [
+      "轮廓清楚、颜色够饱和的单个主体：一只仓鼠、一个滑板的人、一艘皮艇、一栋小屋",
+      "能点出物件、动作或地点的照片：自拍、抛球、一枝向日葵、一杯橙汁",
+      "旁边有少量物件、好收成图标的画面：叶子和花、耳机、甜筒"
+    ],
+    "poor": [
+      "想让下半仍是写实照片，或不要黏土、不要像素图标、不要斜向字带",
+      "标题要写感想和抒情，或让英文独占大标题",
+      "挤作一团的人群，或满是招牌小字的街景，收不成居中的黏土符号"
+    ]
+  },
+  "en": {
+    "name": "Clay Boot Screen",
+    "tagline": "Turns the lower half into a glossy clay symbol on cool white, with extruded bitmap type and diagonal bands.",
+    "look": "The upper half keeps the photograph as it was taken, subject, objects and light included, with no words added there. The lower half is a cool white gradient: the subject becomes a glossy clay symbol in the centre, objects become pixel voxel icons, and bitmap letters sit largest at the top in stepped isometric extrusion of the most saturated colour, softly lit, while looping text bands cross on a diagonal and pass in front of and behind the symbol. The saturated hue leads, black is secondary, a warm hue accents, high-key and high-chroma, warm set hard against cool, bright, buoyant and energetic. Symmetry follows a central axis, the symbol low under the title, icons bleeding off the lower left and upper right, bands bleeding off the sides, margins at top and bottom so the title and symbol stay off the edge, type and imagery about equal to the empty ground; the title names an object, an action or a place, like an old computer boot screen, with a museum label below, in any language, Chinese in simplified characters when Chinese is used, English only as a companion, and no reflective musings.",
+    "traits": [
+      "Glossy clay central symbol",
+      "Pixel voxel icons",
+      "Stepped isometric bitmap type",
+      "Diagonal looping text bands",
+      "Cool white gradient and boot-screen title"
+    ],
+    "good": [
+      "A single subject with a clear outline and a saturated colour: a hamster, a person on a skateboard, a kayak, a cottage",
+      "A photo that can name an object, an action or a place: a selfie, tossing balls, a sunflower, a glass of orange juice",
+      "A few nearby objects that can become icons: a leaf and a flower, headphones, an ice-cream cone"
+    ],
+    "poor": [
+      "Requests to keep the lower half photographic, or to drop the clay, the pixel icons or the diagonal bands",
+      "Requests for a reflective or lyrical title, or for English to stand as the only headline",
+      "A packed crowd, or a street full of shop signs, which will not gather into one centred clay symbol"
+    ]
+  },
+  "ja": {
+    "name": "粘土の起動画面",
+    "tagline": "写真の下半分を光沢のある粘土の記号にし、ドット文字と斜めの文字帯を添えます。",
+    "look": "上半分は元の写真のまま、主体と物とその場の光を残し、文字は加えません。下半分は冷たい白のグラデーションの上で、主体を中央の光沢ある粘土の記号に、物をピクセルの立方体アイコンにし、見出しは最上段で最大のドット文字として、写真で最も鮮やかな色の階段状アイソメ押し出しに柔らかい光を当て、斜めに交わる文字の帯が記号の前と後ろを抜けます。色は写真に沿い、最も鮮やかな色を主色、黒を副色、暖色を添え色にして、明るく抜け、彩度が高く、寒暖の対比が強く、明るく弾んで勢いがあります。中心軸で左右を揃え、記号は見出しの下に低く置き、アイコンは左下と右上からはみ出して釣り合い、文字の帯は左右からはみ出し、上下に余白を残して見出しと記号は縁に触れず、図と文字は余白とおおよそ釣り合い、見出しは写真の具体的な物や動作や場所から取って古いパソコンの起動画面の文字のように書き、下に展示ラベルの注記を添え、言語は限らず、中国語は簡体字、英語は添え、感想は書きません。",
+    "traits": [
+      "光沢ある粘土の中心記号",
+      "ピクセルの立方体アイコン",
+      "主色の階段状ドット文字",
+      "斜めに交わる文字の帯",
+      "冷たい白と起動画面の見出し"
+    ],
+    "good": [
+      "輪郭がはっきりして色の鮮やかな単体：ハムスター、スケートボードの人、カヤック、小さな家",
+      "物、動作、場所を名指しできる写真：自撮り、ボールを投げる人、ひまわり、オレンジジュース",
+      "そばに少ない物があり、アイコンにしやすい画面：葉と花、ヘッドホン、アイスクリーム"
+    ],
+    "poor": [
+      "下半分を写真のままにしたい、粘土やピクセルのアイコンや斜めの帯を外したい場合",
+      "見出しに感想や抒情を書きたい、英語だけを大見出しにしたい場合",
+      "押し合う群衆や、看板の文字で埋まった街（中央の粘土の記号にまとまりません）"
+    ]
+  },
+  "ko": {
+    "name": "점토 부팅 화면",
+    "tagline": "사진 아래쪽을 광택 점토 상징으로 만들고, 돌출 도트 글자와 비스듬한 글자 띠를 얹습니다.",
+    "look": "위쪽은 원래 사진 그대로 두고, 주제와 사물과 그 자리의 빛을 남기며 글자는 더하지 않습니다. 아래쪽은 차가운 흰 그라데이션 위에, 주제를 가운데의 광택 있는 점토 상징으로, 사물을 픽셀 입체 아이콘으로 바꾸고, 제목은 맨 위 가장 크게 주색의 계단식 등각 돌출 도트 글자로 두며 부드러운 빛이 돌고, 비스듬히 교차하는 글자 띠가 상징의 앞뒤를 지나갑니다. 색은 사진을 따르고, 가장 선명한 색이 주색, 검정은 보조색, 따뜻한 색은 포인트이며, 밝고 채도가 높고, 차가운 색과 따뜻한 색의 대비가 세며, 환하고 들뜬 기세가 있습니다. 중심축으로 좌우를 맞추고, 상징은 제목 아래 낮게 두며, 아이콘은 왼쪽 아래와 오른쪽 위에서 밖으로 나가고, 글자 띠는 좌우로 나가며, 위아래는 여백을 두어 제목과 상징이 가장자리에 닿지 않고, 그림과 글자는 여백과 얼추 비슷하며, 제목은 사진 속 구체적인 사물이나 동작이나 장소에서 가져와 오래된 컴퓨터 부팅 화면의 글자처럼 쓰고, 아래에 전시 라벨 주를 달며, 언어는 자유이고, 중국어를 쓰면 간체, 영어는 곁들이며, 감상은 쓰지 않습니다.",
+    "traits": [
+      "광택 점토 중심 상징",
+      "픽셀 입체 아이콘",
+      "주색의 계단식 도트 글자",
+      "비스듬히 교차하는 글자 띠",
+      "차가운 흰 바탕과 부팅 제목"
+    ],
+    "good": [
+      "윤곽이 분명하고 색이 선명한 하나의 주제: 햄스터, 스케이트보드를 탄 사람, 카약, 작은 집",
+      "사물이나 동작이나 장소를 짚을 수 있는 사진: 셀카, 공을 던지는 사람, 해바라기, 오렌지 주스",
+      "옆에 물건이 적어 아이콘으로 줄이기 좋은 화면: 잎과 꽃, 헤드폰, 아이스크림"
+    ],
+    "poor": [
+      "아래쪽을 사실적인 사진으로 두거나, 점토와 픽셀 아이콘과 비스듬한 띠를 빼고 싶은 경우",
+      "제목에 감상이나 서정을 쓰거나, 영어만으로 큰 제목을 차지하게 하고 싶은 경우",
+      "한데 뭉친 사람들, 간판 글자로 가득한 거리(가운데 점토 상징 하나로 모이지 않습니다)"
+    ]
+  },
+  "ar": {
+    "name": "طين شاشة الإقلاع",
+    "tagline": "يحوّل النصف السفلي إلى رمز من طين لامع على أبيض بارد، مع عنوان نقطي بارز وأشرطة كتابة مائلة.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، وفيه العنصر والأشياء وضوء المكان، بلا كلمات مضافة. يقوم النصف السفلي على تدرج أبيض بارد، فيصير العنصر رمزاً مركزياً من طين لامع، وتصير الأشياء أيقونات من مكعبات البكسل، ويجلس العنوان في الأعلى وهو الأكبر بحروف بكسل ذات بروز متدرج متساوي القياس بلون الصورة الأشد تشبعاً وضوء ناعم، وتتقاطع أشرطة كتابة مائلة تمر أمام الرمز وخلفه. يتبع اللون الصورة، فالأشد تشبعاً لون رئيس والأسود ثانوي ولون دافئ للتوكيد، بإضاءة ساطعة وتشبّع مرتفع وتباين قوي بين الدافئ والبارد، في مشهد مشرق خفيف مندفع. التناظر على محور الوسط، والرمز منخفض تحت العنوان، والأيقونات تخرج من أسفل اليسار وأعلى اليمين، والأشرطة تخرج من الجانبين، والهوامش في الأعلى والأسفل حتى يبقى العنوان والرمز بعيدين عن الحافة، والنص والصورة يقاربان الفراغ؛ ويُؤخذ العنوان من شيء أو حركة أو مكان في الصورة، كحروف شاشة إقلاع حاسوب قديم، وتحته تعليق بطاقة عرض، بأي لغة، وبالصينية المبسطة إن استُعملت الصينية، والإنجليزية مرافقة فقط، بلا خواطر تأملية.",
+    "traits": [
+      "رمز مركزي من طين لامع",
+      "أيقونات من مكعبات البكسل",
+      "حروف بكسل ببروز متدرج",
+      "أشرطة كتابة مائلة متقاطعة",
+      "تدرج أبيض بارد وعنوان إقلاع"
+    ],
+    "good": [
+      "عنصر واحد واضح المحيط بلون مشبع: هامستر، شخص على لوح تزلج، قارب كاياك، كوخ",
+      "صورة يُسمّى فيها شيء أو حركة أو مكان: صورة ذاتية، رمي الكرات، دوّار الشمس، كوب عصير",
+      "أشياء قليلة بجانب العنصر تصلح أيقونات: ورقة وزهرة، سماعات، مخروط مثلجات"
+    ],
+    "poor": [
+      "طلب إبقاء النصف السفلي صورة واقعية، أو حذف الطين أو أيقونات البكسل أو الأشرطة المائلة",
+      "طلب عنوان من خواطر وتأمل، أو جعل الإنجليزية العنوان الوحيد لا المرافقة",
+      "حشد متزاحم أو شارع مليء باللافتات، إذ لا يجتمع في رمز طيني واحد في الوسط"
+    ]
+  }
+}
